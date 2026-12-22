@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit Risk Copilot: explainable credit memos</title><meta name="description" content="Explainable credit scorecard, stress tests and covenants for Indian borrowers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15181D;--ink-2:#475467;--muted:#667085;--line:#E4E7EC;--canvas:#F6F7F9;--panel:#fff;--primary:#1570EF;--primary-soft:#EAF2FE;--error:#B42318;--error-bg:#FEF3F2;--warn:#B54708;--warn-bg:#FFFAEB;--ok:#067647;--ok-bg:#ECFDF3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:14px/1.5 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--primary)}
+.wrap{max-width:1240px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:28px;line-height:1.2;font-weight:600;margin:0 0 8px}
+h2{font-size:20px;line-height:1.2;font-weight:600;margin:0}
+h3{font-size:16px;font-weight:600;margin:0 0 6px}
+.lede{font-size:16px;color:var(--ink-2);max-width:780px;margin:0}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:12px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-top:24px;overflow:hidden}
+.panel-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 20px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.panel-head p{margin:0;color:var(--muted);font-size:13px}
+.pad{padding:16px 20px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.kpi{padding:16px 20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:-1px}
+.kpi b{display:block;font-size:24px;font-weight:600;line-height:1.2}
+.kpi span{color:var(--muted);font-size:13px}
+table{border-collapse:collapse;width:100%}
+th,td{padding:9px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:500;color:var(--ink-2);font-size:13px;background:#FBFCFD}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.scroll{overflow-x:auto}
+.chip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:500;white-space:nowrap}
+.ok{background:var(--ok-bg);color:var(--ok)}.warn{background:var(--warn-bg);color:var(--warn)}.bad{background:var(--error-bg);color:var(--error)}.info{background:#F2F4F7;color:var(--ink-2)}
+.calc{font-size:13px;color:var(--ink-2)}
+.muted{color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr}
+.grid2>div{min-width:0}
+.grid2>div+div{border-left:1px solid var(--line)}
+.bar{height:10px;background:var(--primary-soft);border-radius:3px;position:relative}
+.bar i{position:absolute;top:0;bottom:0;background:var(--primary);border-radius:3px}
+.note{font-size:13px;color:var(--ink-2);background:var(--canvas);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+footer{margin-top:32px;color:var(--muted);font-size:13px}
+@media (max-width:860px){.grid2{grid-template-columns:1fr}.grid2>div+div{border-left:0;border-top:1px solid var(--line)}}
+</style></head>
+<body><div class="wrap"><h1>Credit Risk Copilot</h1>
+<p class="lede">An explainable credit scorecard and credit memo for Indian corporate borrowers. Eight factors (leverage, interest cover, debt service,
+gearing, cash flow, margin, stability, scale) add up to a grade out of 100, so every grade can be traced point by point, stress-tested and explained.</p>
+<section class="panel"><div class="panel-head"><h2>Borrowers</h2><p>Latest reported year. Open one for the full memo.</p></div>
+<div class="scroll"><table><thead><tr><th class="">Borrower</th><th class="n">Borrowings</th><th class="n">Net debt / EBITDA</th><th class="n">Interest cover</th><th class="n">Score</th><th class="n">Grade</th><th class="n">Grade under stress</th><th class="n">Recommendation</th></tr></thead><tbody><tr><td class=""><a href="CERA.html"><b>Cera Sanitaryware Ltd</b></a><br><span class="muted">Sanitaryware</span></td><td class="n">₹67 cr</td><td class="n">-2.09x</td><td class="n">43.14x</td><td class="n">92.0</td><td class="n"><span class="chip ok">CR1</span></td><td class="n"><span class="chip ok">CR1</span></td><td class="n"><span class="chip ok">Approve</span></td></tr><tr><td class=""><a href="KAJARIACER.html"><b>Kajaria Ceramics Ltd</b></a><br><span class="muted">Tiles</span></td><td class="n">₹229 cr</td><td class="n">0.22x</td><td class="n">37.78x</td><td class="n">91.0</td><td class="n"><span class="chip ok">CR1</span></td><td class="n"><span class="chip ok">CR1</span></td><td class="n"><span class="chip ok">Approve</span></td></tr><tr><td class=""><a href="SOMANYCERA.html"><b>Somany Ceramics Ltd</b></a><br><span class="muted">Tiles</span></td><td class="n">₹374 cr</td><td class="n">1.39x</td><td class="n">5.38x</td><td class="n">69.0</td><td class="n"><span class="chip ok">CR3</span></td><td class="n"><span class="chip warn">CR4</span></td><td class="n"><span class="chip ok">Approve</span></td></tr><tr><td class=""><a href="KPIL.html"><b>Kalpataru Projects International Ltd</b></a><br><span class="muted">EPC (power transmission)</span></td><td class="n">₹3,543 cr</td><td class="n">1.46x</td><td class="n">3.51x</td><td class="n">63.5</td><td class="n"><span class="chip warn">CR4</span></td><td class="n"><span class="chip warn">CR5</span></td><td class="n"><span class="chip warn">Approve with covenants</span></td></tr><tr><td class=""><a href="CENTURYPLY.html"><b>Century Plyboards (India) Ltd</b></a><br><span class="muted">Wood panels</span></td><td class="n">₹1,765 cr</td><td class="n">2.70x</td><td class="n">5.76x</td><td class="n">52.0</td><td class="n"><span class="chip warn">CR5</span></td><td class="n"><span class="chip bad">CR6</span></td><td class="n"><span class="chip warn">Approve with covenants</span></td></tr><tr><td class=""><a href="KEC.html"><b>KEC International Ltd</b></a><br><span class="muted">EPC (power transmission)</span></td><td class="n">₹5,378 cr</td><td class="n">2.88x</td><td class="n">2.14x</td><td class="n">36.5</td><td class="n"><span class="chip bad">CR6</span></td><td class="n"><span class="chip bad">CR7</span></td><td class="n"><span class="chip bad">Decline</span></td></tr></tbody></table></div></section>
+<section class="panel"><div class="pad note">The featured memo is <a href="KEC.html">KEC International</a>, a leveraged mid-cap EPC contractor.
+"Grade under stress" applies EBITDA −20% and interest rates +2 points together.</div></section><footer>Data: Screener.in annual tables (compiled from company filings), prices of 21 Dec 2026. ₹ crore. An internal-style grade built for learning; not a credit rating and not lending advice. <a href="https://github.com/Alpha-analyst/credit-risk-copilot">github.com/Alpha-analyst/credit-risk-copilot</a></footer></div></body></html>

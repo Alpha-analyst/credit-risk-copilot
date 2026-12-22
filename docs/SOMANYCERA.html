@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit memo: Somany Ceramics Ltd</title><meta name="description" content="Explainable credit scorecard and memo for Somany Ceramics Ltd.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15181D;--ink-2:#475467;--muted:#667085;--line:#E4E7EC;--canvas:#F6F7F9;--panel:#fff;--primary:#1570EF;--primary-soft:#EAF2FE;--error:#B42318;--error-bg:#FEF3F2;--warn:#B54708;--warn-bg:#FFFAEB;--ok:#067647;--ok-bg:#ECFDF3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--ink);font:14px/1.5 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--primary)}
+.wrap{max-width:1240px;margin:0 auto;padding:32px 24px 64px}
+h1{font-size:28px;line-height:1.2;font-weight:600;margin:0 0 8px}
+h2{font-size:20px;line-height:1.2;font-weight:600;margin:0}
+h3{font-size:16px;font-weight:600;margin:0 0 6px}
+.lede{font-size:16px;color:var(--ink-2);max-width:780px;margin:0}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:12px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin-top:24px;overflow:hidden}
+.panel-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 20px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.panel-head p{margin:0;color:var(--muted);font-size:13px}
+.pad{padding:16px 20px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.kpi{padding:16px 20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:-1px}
+.kpi b{display:block;font-size:24px;font-weight:600;line-height:1.2}
+.kpi span{color:var(--muted);font-size:13px}
+table{border-collapse:collapse;width:100%}
+th,td{padding:9px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:500;color:var(--ink-2);font-size:13px;background:#FBFCFD}
+td.n,th.n{text-align:right;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.scroll{overflow-x:auto}
+.chip{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;font-weight:500;white-space:nowrap}
+.ok{background:var(--ok-bg);color:var(--ok)}.warn{background:var(--warn-bg);color:var(--warn)}.bad{background:var(--error-bg);color:var(--error)}.info{background:#F2F4F7;color:var(--ink-2)}
+.calc{font-size:13px;color:var(--ink-2)}
+.muted{color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr}
+.grid2>div{min-width:0}
+.grid2>div+div{border-left:1px solid var(--line)}
+.bar{height:10px;background:var(--primary-soft);border-radius:3px;position:relative}
+.bar i{position:absolute;top:0;bottom:0;background:var(--primary);border-radius:3px}
+.note{font-size:13px;color:var(--ink-2);background:var(--canvas);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+footer{margin-top:32px;color:var(--muted);font-size:13px}
+@media (max-width:860px){.grid2{grid-template-columns:1fr}.grid2>div+div{border-left:0;border-top:1px solid var(--line)}}
+</style></head>
+<body><div class="wrap"><div class="crumb"><a href="index.html">Credit Risk Copilot</a> / SOMANYCERA</div>
+<h1>Credit memo: Somany Ceramics Ltd</h1>
+<p class="lede">Tiles · FY2026 consolidated figures. Recommendation: <span class="chip ok">Approve</span></p>
+<section class="panel"><div class="kpis">
+ <div class="kpi"><b><span class="chip ok">CR3</span> Adequate</b><span>internal grade, 69.0/100</span></div>
+ <div class="kpi"><b>₹374 cr</b><span>borrowings</span></div>
+ <div class="kpi"><b>1.39x</b><span>net debt / EBITDA</span></div>
+ <div class="kpi"><b>5.38x</b><span>interest cover</span></div>
+ <div class="kpi"><b>1.82x</b><span>debt service cover (proxy)</span></div>
+ <div class="kpi"><b>9.2%</b><span>EBITDA margin</span></div>
+</div></section>
+
+<section class="panel"><div class="panel-head"><h2>Recommendation</h2><p>Approve on CR1-CR3 if cover stays at 2x+ under combined stress; decline on CR6-CR7 or stressed cover below 1.5x; otherwise covenants.</p></div>
+<div class="grid2"><div class="pad"><p style="margin:0 0 8px"><span class="chip ok">Approve</span></p><ul style="margin:0;padding-left:18px"><li>Base grade CR3 (Adequate), 69.0 of 100 points</li><li>Under EBITDA −20% and rates +2 points: grade CR4, interest cover 3.72x</li></ul></div>
+<div class="pad"><h3>Proposed covenants</h3><ul style="margin:0;padding-left:18px"><li>Net debt / EBITDA not above 2x, tested every half-year (now 1.39x)</li><li>Interest cover (EBITDA / interest) at least 3.5x (now 5.38x)</li><li>Debt service cover at least 1.2x on actual repayments</li></ul></div></div></section>
+
+<section class="panel"><div class="grid2"><div class="pad"><h3>Strengths</h3><ul style="margin:0;padding-left:18px"><li>Debt / equity: 0.44x (scores 8/10)</li><li>Operating cash flow / debt: 0.70x (scores 9/10)</li><li>Margin stability (5-year range): 2.3% (scores 8/10)</li></ul></div>
+<div class="pad"><h3>Risks</h3><ul style="margin:0;padding-left:18px"><li>EBITDA margin: 9.2% (scores 4/10). Profit cushion per rupee of sales.</li><li>Scale (sales): ₹2,790 cr (scores 4/10). Larger borrowers usually have more ways to raise money.</li></ul></div></div></section>
+
+<section class="panel"><div class="panel-head"><h2>Why this grade</h2><p>Each factor's points out of its weight. The grade is their sum, so nothing is hidden.</p></div>
+<div class="scroll"><table><thead><tr><th>Factor</th><th class="n">Value</th><th class="n">Score</th><th></th><th class="n">Points</th></tr></thead><tbody><tr><td><b>Net debt / EBITDA</b><div class="calc">How many years of operating profit it would take to repay net debt.</div></td>
+      <td class="n">1.39x</td><td class="n">7/10</td>
+      <td style="width:28%"><div class="bar"><i style="width:70%"></i></div></td>
+      <td class="n">17.5 / 25</td></tr><tr><td><b>Interest cover (EBITDA / interest)</b><div class="calc">Room to keep paying interest if profits fall.</div></td>
+      <td class="n">5.38x</td><td class="n">7/10</td>
+      <td style="width:28%"><div class="bar"><i style="width:70%"></i></div></td>
+      <td class="n">14.0 / 20</td></tr><tr><td><b>Debt service cover (proxy)</b><div class="calc">EBITDA less tax, against interest plus an assumed yearly principal repayment.</div></td>
+      <td class="n">1.82x</td><td class="n">7/10</td>
+      <td style="width:28%"><div class="bar"><i style="width:70%"></i></div></td>
+      <td class="n">10.5 / 15</td></tr><tr><td><b>Debt / equity</b><div class="calc">How much of the balance sheet lenders fund compared with owners.</div></td>
+      <td class="n">0.44x</td><td class="n">8/10</td>
+      <td style="width:28%"><div class="bar"><i style="width:80%"></i></div></td>
+      <td class="n">8.0 / 10</td></tr><tr><td><b>Operating cash flow / debt</b><div class="calc">Share of debt that one year&#x27;s operating cash could repay (3-year average).</div></td>
+      <td class="n">0.70x</td><td class="n">9/10</td>
+      <td style="width:28%"><div class="bar"><i style="width:90%"></i></div></td>
+      <td class="n">9.0 / 10</td></tr><tr><td><b>EBITDA margin</b><div class="calc">Profit cushion per rupee of sales.</div></td>
+      <td class="n">9.2%</td><td class="n">4/10</td>
+      <td style="width:28%"><div class="bar"><i style="width:40%"></i></div></td>
+      <td class="n">4.0 / 10</td></tr><tr><td><b>Margin stability (5-year range)</b><div class="calc">How much the margin has swung; steadier earnings carry less risk.</div></td>
+      <td class="n">2.3%</td><td class="n">8/10</td>
+      <td style="width:28%"><div class="bar"><i style="width:80%"></i></div></td>
+      <td class="n">4.0 / 5</td></tr><tr><td><b>Scale (sales)</b><div class="calc">Larger borrowers usually have more ways to raise money.</div></td>
+      <td class="n">₹2,790 cr</td><td class="n">4/10</td>
+      <td style="width:28%"><div class="bar"><i style="width:40%"></i></div></td>
+      <td class="n">2.0 / 5</td></tr>
+<tr><td><b>Total</b></td><td></td><td></td><td></td><td class="n"><b>69.0 / 100</b></td></tr></tbody></table></div>
+<div class="pad"><h3>What would move the grade up</h3><ul style="margin:0;padding-left:18px"><li>Net debt / EBITDA: from 1.39x to 0.00x would add 7.5 points and reach the next grade.</li><li>Interest cover (EBITDA / interest): from 5.38x to 15.00x would add 6.0 points and reach the next grade.</li><li>EBITDA margin: from 9.2% to 25.0% would add 6.0 points and reach the next grade.</li></ul></div></section>
+
+<section class="panel"><div class="panel-head"><h2>Stress tests</h2><p>EBITDA shocks cut EBITDA and operating cash one for one; rate shocks add interest on all borrowings; tax is recomputed.</p></div>
+<div class="scroll"><table><thead><tr><th class="">Case</th><th class="n">Interest cover</th><th class="n">Net debt / EBITDA</th><th class="n">Debt service cover</th><th class="n">Score</th><th class="n">Grade</th></tr></thead><tbody><tr><td class="">Base</td><td class="n">5.38x</td><td class="n">1.39x</td><td class="n">1.82x</td><td class="n">69.0</td><td class="n"><span class="chip ok">CR3</span></td></tr><tr><td class="">EBITDA −20%</td><td class="n">4.30x</td><td class="n">1.73x</td><td class="n">1.53x</td><td class="n">61.0</td><td class="n"><span class="chip warn">CR4</span></td></tr><tr><td class="">Rates +2 points</td><td class="n">4.65x</td><td class="n">1.39x</td><td class="n">1.73x</td><td class="n">65.5</td><td class="n"><span class="chip ok">CR3</span></td></tr><tr><td class="">EBITDA −20% and rates +2 points</td><td class="n">3.72x</td><td class="n">1.73x</td><td class="n">1.46x</td><td class="n">57.5</td><td class="n"><span class="chip warn">CR4</span></td></tr><tr><td class="">Severe: EBITDA −35%, rates +3 points</td><td class="n">2.83x</td><td class="n">2.13x</td><td class="n">1.23x</td><td class="n">51.5</td><td class="n"><span class="chip warn">CR5</span></td></tr></tbody></table></div></section>
+
+<section class="panel"><div class="panel-head"><h2>Five-year trend</h2><p>The same scorecard applied to each year</p></div>
+<div class="scroll"><table><thead><tr><th class=""></th><th class="n">FY2022</th><th class="n">FY2023</th><th class="n">FY2024</th><th class="n">FY2025</th><th class="n">FY2026</th></tr></thead><tbody><tr><td class="">Net debt / EBITDA</td><td class="n">2.18x</td><td class="n">2.66x</td><td class="n">1.43x</td><td class="n">1.55x</td><td class="n">1.39x</td></tr><tr><td class="">Interest cover</td><td class="n">6.90x</td><td class="n">4.73x</td><td class="n">5.50x</td><td class="n">4.27x</td><td class="n">5.38x</td></tr><tr><td class="">Debt service cover (proxy)</td><td class="n">1.32x</td><td class="n">1.11x</td><td class="n">1.73x</td><td class="n">1.57x</td><td class="n">1.82x</td></tr><tr><td class="">Debt / equity</td><td class="n">0.71x</td><td class="n">0.68x</td><td class="n">0.53x</td><td class="n">0.47x</td><td class="n">0.44x</td></tr><tr><td class="">EBITDA margin</td><td class="n">9.9%</td><td class="n">7.6%</td><td class="n">9.7%</td><td class="n">8.3%</td><td class="n">9.2%</td></tr><tr><td class="">Score</td><td class="n">58.5</td><td class="n">50.0</td><td class="n">66.0</td><td class="n">62.5</td><td class="n">69.0</td></tr><tr><td class="">Grade</td><td class="n"><span class="chip warn">CR4</span></td><td class="n"><span class="chip warn">CR5</span></td><td class="n"><span class="chip ok">CR3</span></td><td class="n"><span class="chip warn">CR4</span></td><td class="n"><span class="chip ok">CR3</span></td></tr></tbody></table></div></section>
+
+<section class="panel"><div class="panel-head"><h2>Financials</h2><p>₹ crore, consolidated</p></div>
+<div class="scroll"><table><thead><tr><th class=""></th><th class="n">FY2022</th><th class="n">FY2023</th><th class="n">FY2024</th><th class="n">FY2025</th><th class="n">FY2026</th></tr></thead><tbody><tr><td class="">Sales</td><td class="n">₹2,095 cr</td><td class="n">₹2,479 cr</td><td class="n">₹2,605 cr</td><td class="n">₹2,659 cr</td><td class="n">₹2,790 cr</td></tr><tr><td class="">EBITDA</td><td class="n">₹207 cr</td><td class="n">₹189 cr</td><td class="n">₹253 cr</td><td class="n">₹222 cr</td><td class="n">₹258 cr</td></tr><tr><td class="">Interest</td><td class="n">₹30 cr</td><td class="n">₹40 cr</td><td class="n">₹46 cr</td><td class="n">₹52 cr</td><td class="n">₹48 cr</td></tr><tr><td class="">Net profit</td><td class="n">₹93 cr</td><td class="n">₹67 cr</td><td class="n">₹99 cr</td><td class="n">₹58 cr</td><td class="n">₹74 cr</td></tr><tr><td class="">Operating cash flow</td><td class="n">₹143 cr</td><td class="n">₹165 cr</td><td class="n">₹393 cr</td><td class="n">₹141 cr</td><td class="n">₹247 cr</td></tr><tr><td class="">Borrowings</td><td class="n">₹512 cr</td><td class="n">₹534 cr</td><td class="n">₹378 cr</td><td class="n">₹360 cr</td><td class="n">₹374 cr</td></tr><tr><td class="">Investments</td><td class="n">₹60 cr</td><td class="n">₹32 cr</td><td class="n">₹15 cr</td><td class="n">₹16 cr</td><td class="n">₹16 cr</td></tr><tr><td class="">Net worth</td><td class="n">₹726 cr</td><td class="n">₹786 cr</td><td class="n">₹720 cr</td><td class="n">₹771 cr</td><td class="n">₹842 cr</td></tr></tbody></table></div></section>
+
+<section class="panel"><div class="pad note"><b>Method notes.</b> Net debt = borrowings − investments (the source has no separate cash line).
+Debt service cover = (EBITDA − tax) ÷ (interest + borrowings ÷ 5), because the source gives no repayment schedule;
+with real maturities, use those. Operating cash flow under Indian accounting is before interest paid. Grade bands: CR1 ≥85, CR2 ≥75, CR3 ≥65,
+CR4 ≥55, CR5 ≥45, CR6 ≥35, CR7 below.</div></section><footer>Data: Screener.in annual tables (compiled from company filings), prices of 21 Dec 2026. ₹ crore. An internal-style grade built for learning; not a credit rating and not lending advice. <a href="https://github.com/Alpha-analyst/credit-risk-copilot">github.com/Alpha-analyst/credit-risk-copilot</a></footer></div></body></html>

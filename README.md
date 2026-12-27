@@ -1,5 +1,7 @@
 # Credit Risk Copilot
 
+> This project is **Episode 12: The borrower on thin ice** of [Alpha Analyst](https://alpha-analyst.github.io/#ep-credit-risk-copilot), my portfolio told as a manga.
+
 **Live credit memos:** https://alpha-analyst.github.io/credit-risk-copilot/
 
 An explainable credit scorecard and credit memo for Indian corporate borrowers. Eight factors add up to a score out of 100,
